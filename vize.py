@@ -1,0 +1,1 @@
+vize=input("vize sınav notunu giriniz:")
